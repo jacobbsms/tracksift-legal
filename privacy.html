@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — TrackSift</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 40px 20px 80px;
+    line-height: 1.6;
+    color: #1a1a1a;
+    background: #fff;
+  }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e8e8e8; background: #121212; }
+    a { color: #7dbaff; }
+    .updated { color: #999; }
+    h2 { border-bottom-color: #333; }
+  }
+  h1 { font-size: 1.75rem; margin-bottom: 4px; }
+  .updated { color: #666; font-size: 0.9rem; margin-bottom: 32px; }
+  h2 { font-size: 1.2rem; margin-top: 36px; border-bottom: 1px solid #ddd; padding-bottom: 6px; }
+  ul { padding-left: 22px; }
+  li { margin-bottom: 6px; }
+  a { color: #0066cc; }
+</style>
+</head>
+<body>
+
+<h1>Privacy Policy</h1>
+<p class="updated">Effective August 3, 2026</p>
+
+<p>TrackSift ("we," "our," "the app") helps you review and clean up playlists on Spotify and Apple Music. This policy explains what data we access, why, and how it's handled.</p>
+
+<h2>Data We Access</h2>
+<p>To function, TrackSift connects to the streaming service you sign in with:</p>
+<ul>
+  <li><strong>Spotify:</strong> via Spotify's OAuth login, we access your playlists, saved/liked tracks, and the basic profile info (display name, account ID) Spotify provides. We use this solely to display your library and apply the changes (removals, saves, etc.) you make while sifting.</li>
+  <li><strong>Apple Music:</strong> via Apple's MusicKit, with your explicit authorization, we access your library and playlists in the same way, to display and let you edit them.</li>
+</ul>
+<p>We do not access your payment card details, browsing history, contacts, or any data unrelated to your music library.</p>
+
+<h2>Data We Store</h2>
+<p>TrackSift uses Supabase (our backend database provider) to store:</p>
+<ul>
+  <li>Your account identifier (linked to your Spotify or Apple Music sign-in) and email, if provided.</li>
+  <li>Your sift decisions and progress (which tracks you've reviewed, kept, or removed) so your progress syncs across sessions and devices.</li>
+  <li>App preferences (notification settings, audio playback preferences, etc.).</li>
+</ul>
+<p>We do not store your Spotify or Apple Music password. Authentication happens directly with Spotify/Apple via OAuth; TrackSift only receives a limited-scope access token.</p>
+
+<h2>Subscriptions & Payment</h2>
+<p>TrackSift offers an optional Pro subscription (or one-time Lifetime purchase) via Apple's In-App Purchase system, processed through RevenueCat, our subscription management provider. Apple handles all billing directly — TrackSift and RevenueCat never see your card number or full payment details. RevenueCat receives your purchase and subscription status (e.g., active, expired) so we can unlock Pro features on your account.</p>
+
+<h2>We Do Not Sell Your Data</h2>
+<p>We do not sell, rent, or share your personal data with advertisers or data brokers. We do not run ads in TrackSift. Data is only shared with the service providers listed above (Spotify, Apple, Supabase, RevenueCat) as needed to operate the app.</p>
+
+<h2>Data Retention & Deletion</h2>
+<p>You can permanently delete your account and all associated data at any time from Settings → Delete Account & All Data within the app. This immediately and irreversibly removes your sift history, preferences, and account record from our database, and revokes TrackSift's access to your streaming account.</p>
+
+<h2>Children's Privacy</h2>
+<p>TrackSift is not directed at children under 13, and we do not knowingly collect data from children under 13.</p>
+
+<h2>Changes to This Policy</h2>
+<p>If this policy changes materially, we'll update the effective date above. Continued use of the app after changes means you accept the revised policy.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy or your data? Email <a href="mailto:jacobbsms@gmail.com">jacobbsms@gmail.com</a>.</p>
+
+</body>
+</html>
